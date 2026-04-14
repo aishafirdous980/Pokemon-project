@@ -1,0 +1,1 @@
+# Pokemon-project initgit add README.mdgit commit -m first commitgit branch -M maingit remote add origin https://github.com/aishafirdous980/Pokemon-project.gitgit push -u origin main
